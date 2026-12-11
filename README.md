@@ -1,2 +1,2 @@
 # devops-terraform-lab
-Managed by Terraform
+Managed by Terraform.
